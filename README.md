@@ -1,5 +1,3 @@
-# script.sh
-
 A bash script that patches your GNOME user extensions to support GNOME Shell version 50.
 
 ## What it does
