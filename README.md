@@ -2,7 +2,7 @@ A bash script that patches your GNOME user extensions to support GNOME Shell ver
 
 ## What it does
 
-Loops through every extension in `~/.local/share/gnome-shell/extensions/`, checks if GNOME 50 is listed in `metadata.json`, and adds it if missing. At the end, it offers to log you out so the changes take effect immediately.
+Loops through every extension in `~/.local/share/gnome-shell/extensions/`, checks if GNOME 50 is listed in `metadata.json`, and add it if missing. At the end, it offers to log you out so the changes take effect immediately.
 
 ## Usage
 
